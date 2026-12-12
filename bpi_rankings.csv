@@ -1,366 +1,366 @@
 Rank,Team,BPI,SOR
-1,Illinois Fighting Illini,27.2312,2
-2,Houston Cougars,23.5051,1
-3,Duke Blue Devils,23.2477,11
-4,Florida Gators,21.0098,10
-5,Miami Hurricanes,20.6531,30
-6,Vanderbilt Commodores,20.4631,5
-7,Kansas Jayhawks,20.2525,8
-8,Texas Longhorns,20.1884,4
-9,UConn Huskies,19.6666,37
-10,Arizona Wildcats,19.4544,9
-11,Texas Tech Red Raiders,19.1051,16
-12,Iowa State Cyclones,18.6054,67
-13,Marquette Golden Eagles,18.5042,92
-14,UCLA Bruins,18.1328,18
-15,St. John's Red Storm,17.6356,12
-16,Nebraska Cornhuskers,17.6274,23
-17,Michigan State Spartans,17.5335,7
-18,Tennessee Volunteers,17.201,25
-19,Auburn Tigers,16.9629,69
-20,West Virginia Mountaineers,16.8705,22
-21,Utah State Aggies,16.8505,19
-22,Virginia Cavaliers,16.8161,15
-23,Indiana Hoosiers,16.7667,3
-24,Gonzaga Bulldogs,16.7028,49
-25,Ole Miss Rebels,16.238,17
-26,BYU Cougars,16.1351,36
-27,Louisville Cardinals,16.036,24
-28,Texas A&M Aggies,15.9376,14
-29,Oklahoma State Cowboys,15.8433,42
-30,Iowa Hawkeyes,15.6256,58
-31,USC Trojans,15.5417,21
-32,Cincinnati Bearcats,15.4494,34
-33,Baylor Bears,14.9726,48
-34,Alabama Crimson Tide,14.4564,54
-35,TCU Horned Frogs,14.1899,29
-36,Arkansas Razorbacks,14.0233,52
-37,Ohio State Buckeyes,13.2732,75
-38,Creighton Bluejays,13.0726,35
-39,Michigan Wolverines,13.0553,57
-40,NC State Wolfpack,12.8849,60
-41,Missouri Tigers,12.8556,79
-42,VCU Rams,12.6534,53
-43,Kentucky Wildcats,12.4532,59
-44,North Carolina Tar Heels,11.7982,84
-45,Xavier Musketeers,11.7095,47
-46,Purdue Boilermakers,11.4566,127
-47,Grand Canyon Lopes,11.4151,32
-48,Saint Louis Billikens,11.2637,99
-49,High Point Panthers,11.1645,20
-50,LSU Tigers,11.1204,6
-51,Georgia Bulldogs,11.0595,55
-52,Minnesota Golden Gophers,10.8807,38
-53,Mississippi State Bulldogs,10.8365,83
-54,Pittsburgh Panthers,10.7988,13
-55,San Diego State Aztecs,10.4811,39
-56,Villanova Wildcats,10.4636,65
-57,Virginia Tech Hokies,10.4524,50
-58,Florida State Seminoles,10.3393,62
-59,Wichita State Shockers,10.245,26
-60,Providence Friars,10.2229,81
-61,Seton Hall Pirates,10.123,28
-62,Wisconsin Badgers,9.9634,111
-63,Saint Mary's Gaels,9.9279,44
-64,SMU Mustangs,9.9257,51
-65,Wake Forest Demon Deacons,9.8318,70
-66,Rutgers Scarlet Knights,9.8012,64
-67,Notre Dame Fighting Irish,9.7141,41
-68,DePaul Blue Demons,9.6751,66
-69,Memphis Tigers,9.6675,31
-70,Maryland Terrapins,9.4025,119
-71,Oklahoma Sooners,9.3378,153
-72,Oregon Ducks,9.1602,107
-73,New Mexico Lobos,8.9961,68
-74,Syracuse Orange,8.9039,46
-75,Arizona State Sun Devils,8.4258,80
-76,Nevada Wolf Pack,8.3215,74
-77,Colorado Buffaloes,7.8754,114
-78,Texas State Bobcats,7.8551,40
-79,South Carolina Gamecocks,7.6948,33
-80,Clemson Tigers,7.6257,184
-81,Boise State Broncos,7.4221,90
-82,UCF Knights,7.4072,82
-83,Butler Bulldogs,7.2937,115
-84,Murray State Racers,7.2048,45
-85,Stanford Cardinal,7.1514,112
-86,Santa Clara Broncos,7.0231,77
-87,Wyoming Cowboys,7.0109,87
-88,Washington Huskies,6.8446,104
-89,Oregon State Beavers,6.7998,27
-90,George Washington Revolutionaries,6.7778,130
-91,Tulsa Golden Hurricane,6.7567,118
-92,George Mason Patriots,6.7513,106
-93,Georgetown Hoyas,6.7248,43
-94,Boston College Eagles,6.6585,61
-95,South Florida Bulls,6.2264,101
-96,Davidson Wildcats,6.2006,97
-97,UC Santa Barbara Gauchos,5.8951,76
-98,California Golden Bears,5.722,56
-99,Penn State Nittany Lions,5.5386,89
-100,UNLV Rebels,5.4137,86
-101,Colorado State Rams,5.3672,105
-102,Seattle U Redhawks,5.2704,138
-103,Dayton Flyers,5.0749,195
-104,Montana State Bobcats,4.911,156
-105,Illinois State Redbirds,4.9064,203
-106,Wright State Raiders,4.3795,120
-107,North Texas Mean Green,3.8563,123
-108,UC Irvine Anteaters,3.3438,128
-109,Akron Zips,3.2796,166
-110,UIC Flames,3.1374,149
-111,Northwestern Wildcats,2.874,167
-112,Kansas State Wildcats,2.6708,193
-113,Charlotte 49ers,2.6582,78
-114,James Madison Dukes,2.633,165
-115,Richmond Spiders,2.5298,142
-116,UNC Wilmington Seahawks,2.4303,103
-117,Saint Joseph's Hawks,2.2967,93
-118,Furman Paladins,2.2683,108
-119,Miami (OH) RedHawks,2.2474,73
-120,Charleston Cougars,2.1367,170
-121,Stephen F. Austin Lumberjacks,2.1182,98
-122,Liberty Flames,2.0355,148
-123,Rhode Island Rams,1.9701,71
-124,Western Kentucky Hilltoppers,1.9498,117
-125,St. Bonaventure Bonnies,1.8734,102
-126,McNeese Cowboys,1.8021,100
-127,Tennessee Tech Golden Eagles,1.7551,63
-128,Utah Utes,1.6854,240
-129,Fordham Rams,1.5838,94
-130,Temple Owls,1.3721,268
-131,Kennesaw State Owls,1.3609,131
-132,App State Mountaineers,1.3572,110
-133,Loyola Chicago Ramblers,1.2925,182
-134,Kent State Golden Flashes,1.2079,129
-135,Western Michigan Broncos,1.196,158
-136,Drake Bulldogs,1.0753,228
-137,Sam Houston Bearkats,1.0088,125
-138,St. Thomas Tommies,0.8574,294
-139,Central Arkansas Bears,0.8407,88
-140,Valparaiso Beacons,0.7921,160
-141,Colgate Raiders,0.6612,161
-142,Loyola Marymount Lions,0.4386,271
-143,Pepperdine Waves,0.4006,208
-144,Princeton Tigers,0.2995,152
-145,Utah Valley Wolverines,0.2906,132
-146,Portland State Vikings,0.2746,126
-147,Pennsylvania Quakers,0.2735,147
-148,Yale Bulldogs,0.1916,177
-149,Columbia Lions,0.1832,198
-150,Western Carolina Catamounts,0.0475,209
-151,Southern Illinois Salukis,0.0474,257
-152,San Francisco Dons,-0.0105,185
-153,San Diego Toreros,-0.1798,96
-154,Marshall Thundering Herd,-0.2111,215
-155,Belmont Bruins,-0.2383,172
-156,Toledo Rockets,-0.2483,189
-157,Old Dominion Monarchs,-0.2971,72
-158,UT Martin Skyhawks,-0.3214,162
-159,Radford Highlanders,-0.4005,238
-160,Texas A&M-Corpus Christi Islanders,-0.4045,188
-161,Georgia Tech Yellow Jackets,-0.4163,181
-162,Ohio Bobcats,-0.4399,141
-163,Pacific Tigers,-0.4744,242
-164,Washington State Cougars,-0.5084,280
-165,Duquesne Dukes,-0.61,140
-166,UTEP Miners,-0.8187,145
-167,Lamar Cardinals,-0.916,217
-168,Florida Atlantic Owls,-0.9554,134
-169,Rice Owls,-0.9695,109
-170,Cornell Big Red,-0.9821,241
-171,Tennessee State Tigers,-0.9843,139
-172,Stony Brook Seawolves,-0.9936,116
-173,Towson Tigers,-1.007,183
-174,Arkansas State Red Wolves,-1.0943,95
-175,Chattanooga Mocs,-1.1118,190
-176,Delaware Blue Hens,-1.1185,137
-177,UAB Blazers,-1.1559,243
-178,Samford Bulldogs,-1.3861,124
-179,Northern Illinois Huskies,-1.5456,91
-180,Massachusetts Minutemen,-1.611,175
-181,UMass Lowell River Hawks,-1.7351,159
-182,South Dakota State Jackrabbits,-1.739,212
-183,Louisiana Tech Bulldogs,-1.7521,154
-184,Hawai'i Rainbow Warriors,-1.7648,157
-185,San José State Spartans,-1.7762,196
-186,East Tennessee State Buccaneers,-2.056,173
-187,Indiana State Sycamores,-2.1123,283
-188,UC San Diego Tritons,-2.2002,237
-189,Oral Roberts Golden Eagles,-2.2299,136
-190,Eastern Michigan Eagles,-2.2369,174
-191,Howard Bison,-2.2424,180
-192,Siena Saints,-2.2907,85
-193,Bowling Green Falcons,-2.3833,186
-194,Hofstra Pride,-2.4776,253
-195,Middle Tennessee Blue Raiders,-2.4791,151
-196,American University Eagles,-2.5117,178
-197,Queens University Royals,-2.6598,144
-198,La Salle Explorers,-2.6712,146
-199,Cal State Northridge Matadors,-2.7872,236
-200,Florida Gulf Coast Eagles,-2.8747,282
-201,Cal State Fullerton Titans,-2.9533,113
-202,Merrimack Warriors,-2.9903,265
-203,New Mexico State Aggies,-3.0093,303
-204,Florida International Panthers,-3.0234,179
-205,Georgia State Panthers,-3.0415,327
-206,Elon Phoenix,-3.089,169
-207,Bethune-Cookman Wildcats,-3.2044,320
-208,UC Riverside Highlanders,-3.4429,266
-209,UT Rio Grande Valley Vaqueros,-3.4524,176
-210,Fresno State Bulldogs,-3.4673,133
-211,Troy Trojans,-3.4817,247
-212,Buffalo Bulls,-3.5582,232
-213,Denver Pioneers,-3.5842,298
-214,Campbell Fighting Camels,-3.5898,204
-215,Longwood Lancers,-3.6288,168
-216,Portland Pilots,-3.6461,226
-217,Monmouth Hawks,-3.7504,305
-218,East Carolina Pirates,-3.7664,302
-219,Mercer Bears,-3.8205,197
-220,Idaho Vandals,-3.8756,283
-221,William & Mary Tribe,-3.9349,135
-222,Tulane Green Wave,-3.9394,292
-223,Utah Tech Trailblazers,-3.9778,230
-224,Northern Iowa Panthers,-4.0052,225
-225,UT Arlington Mavericks,-4.0445,191
-226,Green Bay Phoenix,-4.067,231
-227,Eastern Washington Eagles,-4.0772,270
-228,South Alabama Jaguars,-4.119,200
-229,Drexel Dragons,-4.1268,220
-230,Cal Poly Mustangs,-4.1563,171
-231,Boston University Terriers,-4.2264,164
-232,Harvard Crimson,-4.2725,332
-233,Montana Grizzlies,-4.2794,229
-234,Northeastern Huskies,-4.3064,246
-235,Lehigh Mountain Hawks,-4.3815,256
-236,Houston Christian Huskies,-4.5327,192
-237,Long Beach State Beach,-4.5865,218
-238,Milwaukee Panthers,-4.597,279
-239,Presbyterian Blue Hose,-4.6611,278
-240,Lipscomb Bisons,-4.663,245
-241,Jacksonville State Gamecocks,-4.7185,274
-242,Bradley Braves,-4.7676,324
-243,Ball State Cardinals,-4.8532,276
-244,Vermont Catamounts,-4.9743,337
-245,Southern Miss Golden Eagles,-5.0185,251
-246,Youngstown State Penguins,-5.0227,143
-247,Fairfield Stags,-5.0591,194
-248,Louisiana Ragin' Cajuns,-5.0846,312
-249,Idaho State Bengals,-5.305,233
-250,Tarleton State Texans,-5.3629,163
-251,Cal State Bakersfield Roadrunners,-5.4047,222
-252,Lindenwood Lions,-5.4161,326
-253,UNC Asheville Bulldogs,-5.5194,261
-254,Iona Gaels,-5.5359,288
-255,UNC Greensboro Spartans,-5.5411,309
-256,UC Davis Aggies,-5.5531,254
-257,Wofford Terriers,-5.5629,289
-258,Kansas City Roos,-5.643,275
-259,Southern Utah Thunderbirds,-5.645,337
-260,Evansville Purple Aces,-5.6481,155
-261,Northern Kentucky Norse,-5.6679,227
-262,Northern Colorado Bears,-5.6712,234
-263,Sacramento State Hornets,-5.675,329
-264,Austin Peay Governors,-5.6851,321
-265,North Dakota State Bison,-5.7618,332
-266,Grambling Tigers,-5.7797,206
-267,Dartmouth Big Green,-5.7815,291
-268,South Dakota Coyotes,-5.8069,296
-269,Little Rock Trojans,-5.8132,327
-270,Georgia Southern Eagles,-5.8506,304
-271,Northern Arizona Lumberjacks,-6.0518,211
-272,Central Michigan Chippewas,-6.0526,244
-273,Purdue Fort Wayne Mastodons,-6.1237,260
-274,California Baptist Lancers,-6.1422,221
-275,Charleston Southern Buccaneers,-6.1755,267
-276,Winthrop Eagles,-6.236,337
-277,Northwestern State Demons,-6.2925,224
-278,Abilene Christian Wildcats,-6.3361,210
-279,Brown Bears,-6.3496,337
-280,Coastal Carolina Chanticleers,-6.3816,235
-281,Jacksonville Dolphins,-6.6187,299
-282,Robert Morris Colonials,-6.6442,337
-283,SIU Edwardsville Cougars,-6.7557,269
-284,Bellarmine Knights,-6.7853,187
-285,Eastern Kentucky Colonels,-6.8269,285
-286,North Carolina A&T Aggies,-6.8347,205
-287,Stetson Hatters,-6.8699,272
-288,Marist Red Foxes,-6.9644,306
-289,Quinnipiac Bobcats,-6.9664,329
-290,The Citadel Bulldogs,-7.0446,258
-291,Lafayette Leopards,-7.0777,309
-292,Fairleigh Dickinson Knights,-7.0782,121
-293,North Dakota Fighting Hawks,-7.0803,213
-294,New Hampshire Wildcats,-7.1887,250
-295,Oakland Golden Grizzlies,-7.1987,300
-296,SE Louisiana Lions,-7.2724,122
-297,Sacred Heart Pioneers,-7.4232,297
-298,Army Black Knights,-7.4686,307
-299,UTSA Roadrunners,-7.7077,273
-300,Central Connecticut Blue Devils,-7.8395,201
-301,West Florida Argonauts,-7.9202,329
-302,Nicholls Colonels,-8.0524,332
-303,Southeast Missouri State Redhawks,-8.0985,316
-304,VMI Keydets,-8.1298,262
-305,Alabama A&M Bulldogs,-8.1626,202
-306,East Texas A&M Lions,-8.278,207
-307,Wagner Seahawks,-8.3165,263
-308,IU Indianapolis Jaguars,-8.4451,239
-309,North Carolina Central Eagles,-8.7647,337
-310,Omaha Mavericks,-8.8344,219
-311,Southern Jaguars,-8.8452,280
-312,Bryant Bulldogs,-8.8903,287
-313,Weber State Wildcats,-8.908,277
-314,Air Force Falcons,-8.9953,249
-315,Mercyhurst Lakers,-9.0168,214
-316,Incarnate Word Cardinals,-9.0412,337
-317,Navy Midshipmen,-9.059,332
-318,UMBC Retrievers,-9.2725,264
-319,Cleveland State Vikings,-9.2826,223
-320,Missouri State Bears,-9.2999,248
-321,Morehead State Eagles,-9.352,314
-322,North Florida Ospreys,-9.3842,216
-323,Southern Indiana Screaming Eagles,-9.4954,337
-324,Le Moyne Dolphins,-9.4965,322
-325,Saint Peter's Peacocks,-9.5245,322
-326,Maine Black Bears,-9.6024,318
-327,Chicago State Cougars,-9.8578,252
-328,Manhattan Jaspers,-9.937,315
-329,Prairie View A&M Panthers,-9.9395,293
-330,Long Island University Sharks,-9.9532,337
-331,New Haven Chargers,-9.9687,286
-332,North Alabama Lions,-9.9822,199
-333,West Georgia Wolves,-10.1052,316
-334,Binghamton Bearcats,-10.1165,259
-335,Bucknell Bison,-10.438,318
-336,South Carolina State Bulldogs,-10.559,295
-337,Mount St. Mary's Mountaineers,-10.8025,301
-338,Coppin State Eagles,-10.8897,337
-339,South Carolina Upstate Spartans,-10.9025,337
-340,Hampton Pirates,-10.9597,337
-341,Jackson State Tigers,-11.0222,150
-342,LSU New Orleans Privateers,-11.0354,313
-343,Niagara Purple Eagles,-11.2695,290
-344,Stonehill Skyhawks,-11.3999,255
-345,Detroit Mercy Titans,-11.5446,325
-346,UL Monroe Warhawks,-11.8059,337
-347,Western Illinois Leathernecks,-11.9025,337
-348,Norfolk State Spartans,-11.9619,337
-349,UAlbany Great Danes,-12.0012,337
-350,Delaware State Hornets,-12.2159,337
-351,NJIT Highlanders,-12.3952,337
-352,Texas Southern Tigers,-12.482,337
-353,Gardner-Webb Runnin' Bulldogs,-12.5883,311
-354,Mississippi Valley State Delta Devils,-13.5769,337
-355,Eastern Illinois Panthers,-13.6026,337
-356,Loyola Maryland Greyhounds,-13.806,332
-357,Rider Broncs,-13.9735,337
-358,Morgan State Bears,-14.0434,337
-359,Canisius Golden Griffins,-14.3568,337
-360,Holy Cross Crusaders,-14.5759,337
-361,Alabama State Hornets,-16.3993,308
-362,Maryland Eastern Shore Hawks,-16.597,337
-363,Alcorn State Braves,-16.7486,337
-364,Florida A&M Rattlers,-18.4147,337
-365,Arkansas-Pine Bluff Golden Lions,-21.6097,337
+1,Illinois Fighting Illini,27.2403,2
+2,Houston Cougars,23.5135,1
+3,Duke Blue Devils,23.2588,11
+4,Florida Gators,21.0173,10
+5,Miami Hurricanes,20.6666,30
+6,Vanderbilt Commodores,20.4791,5
+7,Kansas Jayhawks,20.2707,8
+8,Texas Longhorns,20.1969,4
+9,UConn Huskies,19.6722,37
+10,Arizona Wildcats,19.4061,9
+11,Iowa State Cyclones,19.36,45
+12,Texas Tech Red Raiders,19.1255,16
+13,Marquette Golden Eagles,18.5179,93
+14,UCLA Bruins,18.2259,18
+15,St. John's Red Storm,17.689,12
+16,Nebraska Cornhuskers,17.6342,23
+17,Michigan State Spartans,17.548,7
+18,Tennessee Volunteers,17.2559,25
+19,Auburn Tigers,16.9674,67
+20,West Virginia Mountaineers,16.886,22
+21,Virginia Cavaliers,16.8265,15
+22,Indiana Hoosiers,16.7461,3
+23,Utah State Aggies,16.7448,20
+24,Gonzaga Bulldogs,16.7157,50
+25,Ole Miss Rebels,16.1825,17
+26,BYU Cougars,16.1336,36
+27,Louisville Cardinals,16.0483,24
+28,Texas A&M Aggies,15.9547,14
+29,Oklahoma State Cowboys,15.8609,42
+30,USC Trojans,15.5404,21
+31,Cincinnati Bearcats,15.4576,34
+32,Baylor Bears,14.9883,49
+33,Iowa Hawkeyes,14.8962,71
+34,Alabama Crimson Tide,14.4697,57
+35,TCU Horned Frogs,14.2013,29
+36,Arkansas Razorbacks,14.0294,53
+37,Ohio State Buckeyes,13.2793,75
+38,Creighton Bluejays,13.0431,35
+39,Michigan Wolverines,13.0405,58
+40,NC State Wolfpack,12.9016,59
+41,Missouri Tigers,12.8726,79
+42,VCU Rams,12.6589,54
+43,Kentucky Wildcats,12.3975,61
+44,North Carolina Tar Heels,11.8147,84
+45,Xavier Musketeers,11.6904,48
+46,Purdue Boilermakers,11.4998,126
+47,Grand Canyon Lopes,11.4266,32
+48,Saint Louis Billikens,11.2803,100
+49,High Point Panthers,11.166,19
+50,LSU Tigers,11.1327,6
+51,Georgia Bulldogs,11.0699,56
+52,Minnesota Golden Gophers,10.8791,38
+53,Mississippi State Bulldogs,10.8477,83
+54,Pittsburgh Panthers,10.8092,13
+55,San Diego State Aztecs,10.6228,39
+56,Virginia Tech Hokies,10.5108,51
+57,Villanova Wildcats,10.4668,65
+58,Florida State Seminoles,10.3604,62
+59,Wichita State Shockers,10.2694,26
+60,Providence Friars,10.224,81
+61,Seton Hall Pirates,10.1348,28
+62,Wisconsin Badgers,9.9957,111
+63,Saint Mary's Gaels,9.9849,44
+64,SMU Mustangs,9.9544,52
+65,Wake Forest Demon Deacons,9.8343,69
+66,Rutgers Scarlet Knights,9.7964,64
+67,Notre Dame Fighting Irish,9.7302,40
+68,Memphis Tigers,9.7132,31
+69,DePaul Blue Demons,9.6907,66
+70,Maryland Terrapins,9.4224,119
+71,Oklahoma Sooners,9.3568,152
+72,Oregon Ducks,9.1733,107
+73,Syracuse Orange,8.914,47
+74,New Mexico Lobos,8.911,68
+75,Arizona State Sun Devils,8.4409,80
+76,Nevada Wolf Pack,8.3346,74
+77,Colorado Buffaloes,7.9144,114
+78,Texas State Bobcats,7.8159,41
+79,South Carolina Gamecocks,7.7053,33
+80,Clemson Tigers,7.638,184
+81,UCF Knights,7.4237,82
+82,Boise State Broncos,7.3497,92
+83,Butler Bulldogs,7.3096,115
+84,Murray State Racers,7.2203,46
+85,Stanford Cardinal,7.22,113
+86,Santa Clara Broncos,7.0416,76
+87,Wyoming Cowboys,6.9329,87
+88,Washington Huskies,6.819,104
+89,Oregon State Beavers,6.8115,27
+90,Tulsa Golden Hurricane,6.7998,118
+91,George Washington Revolutionaries,6.7914,129
+92,George Mason Patriots,6.7608,106
+93,Georgetown Hoyas,6.7379,43
+94,Boston College Eagles,6.6616,60
+95,South Florida Bulls,6.2327,101
+96,Davidson Wildcats,6.1765,98
+97,UC Santa Barbara Gauchos,5.8982,77
+98,California Golden Bears,5.6852,55
+99,Penn State Nittany Lions,5.554,88
+100,Illinois State Redbirds,5.5315,199
+101,Colorado State Rams,5.4067,105
+102,UNLV Rebels,5.3737,86
+103,Seattle U Redhawks,5.2242,137
+104,Dayton Flyers,5.0879,194
+105,Montana State Bobcats,4.8235,159
+106,Wright State Raiders,4.3774,121
+107,North Texas Mean Green,3.8725,124
+108,UC Irvine Anteaters,3.3598,127
+109,Akron Zips,3.2798,165
+110,UIC Flames,3.1971,147
+111,Northwestern Wildcats,2.8936,167
+112,Kansas State Wildcats,2.6724,192
+113,Charlotte 49ers,2.6617,78
+114,James Madison Dukes,2.6344,164
+115,Richmond Spiders,2.5595,139
+116,UNC Wilmington Seahawks,2.4281,103
+117,Saint Joseph's Hawks,2.3034,94
+118,Furman Paladins,2.2645,108
+119,Miami (OH) RedHawks,2.2612,73
+120,Stephen F. Austin Lumberjacks,2.1704,97
+121,Charleston Cougars,2.1162,170
+122,Liberty Flames,2.0367,148
+123,McNeese Cowboys,1.9945,99
+124,Rhode Island Rams,1.9809,70
+125,Western Kentucky Hilltoppers,1.9562,117
+126,St. Bonaventure Bonnies,1.876,102
+127,Loyola Chicago Ramblers,1.8362,155
+128,Fordham Rams,1.7966,90
+129,Tennessee Tech Golden Eagles,1.7692,63
+130,Utah Utes,1.6719,238
+131,Temple Owls,1.3792,263
+132,Kennesaw State Owls,1.3624,130
+133,App State Mountaineers,1.3202,112
+134,Kent State Golden Flashes,1.1984,128
+135,Western Michigan Broncos,1.1951,157
+136,Drake Bulldogs,1.0844,226
+137,Sam Houston Bearkats,1.0379,122
+138,Central Arkansas Bears,0.835,89
+139,Valparaiso Beacons,0.7809,160
+140,St. Thomas Tommies,0.6937,288
+141,Colgate Raiders,0.672,158
+142,Loyola Marymount Lions,0.4503,266
+143,Pepperdine Waves,0.4047,207
+144,Portland State Vikings,0.3572,123
+145,Princeton Tigers,0.3264,150
+146,Utah Valley Wolverines,0.2737,133
+147,Pennsylvania Quakers,0.2522,146
+148,Yale Bulldogs,0.2215,176
+149,Columbia Lions,0.189,196
+150,Southern Illinois Salukis,0.0622,254
+151,Western Carolina Catamounts,0.0591,208
+152,San Francisco Dons,0.0083,185
+153,Rice Owls,-0.1314,110
+154,San Diego Toreros,-0.1564,96
+155,Marshall Thundering Herd,-0.2028,214
+156,Belmont Bruins,-0.2346,171
+157,Toledo Rockets,-0.2501,188
+158,Old Dominion Monarchs,-0.2903,72
+159,UT Martin Skyhawks,-0.3288,162
+160,Ohio Bobcats,-0.3888,136
+161,Georgia Tech Yellow Jackets,-0.391,181
+162,Radford Highlanders,-0.4079,234
+163,Texas A&M-Corpus Christi Islanders,-0.4144,187
+164,Pacific Tigers,-0.4987,239
+165,Washington State Cougars,-0.5024,278
+166,Duquesne Dukes,-0.629,140
+167,Delaware Blue Hens,-0.7326,131
+168,UTEP Miners,-0.8131,143
+169,Florida Atlantic Owls,-0.9699,134
+170,Stony Brook Seawolves,-0.9729,116
+171,Tennessee State Tigers,-0.9837,138
+172,Cornell Big Red,-0.984,236
+173,Towson Tigers,-1.0079,182
+174,Arkansas State Red Wolves,-1.077,95
+175,Chattanooga Mocs,-1.1074,190
+176,Lamar Cardinals,-1.1461,249
+177,UAB Blazers,-1.1828,241
+178,Cal State Fullerton Titans,-1.2629,109
+179,Samford Bulldogs,-1.3806,125
+180,Northern Illinois Huskies,-1.5528,91
+181,Massachusetts Minutemen,-1.5897,174
+182,Hawai'i Rainbow Warriors,-1.7428,156
+183,San José State Spartans,-1.7687,193
+184,UMass Lowell River Hawks,-1.7813,161
+185,Louisiana Tech Bulldogs,-1.7954,154
+186,South Dakota State Jackrabbits,-1.8163,216
+187,East Tennessee State Buccaneers,-2.0314,172
+188,Indiana State Sycamores,-2.0986,283
+189,UC San Diego Tritons,-2.199,235
+190,Oral Roberts Golden Eagles,-2.2261,135
+191,Eastern Michigan Eagles,-2.2375,175
+192,Siena Saints,-2.2977,85
+193,Bowling Green Falcons,-2.4003,186
+194,Middle Tennessee Blue Raiders,-2.4719,151
+195,Hofstra Pride,-2.4727,250
+196,American University Eagles,-2.5114,177
+197,Queens University Royals,-2.6671,142
+198,La Salle Explorers,-2.67,145
+199,Howard Bison,-2.7639,217
+200,Cal State Northridge Matadors,-2.7805,231
+201,Florida Gulf Coast Eagles,-2.8818,280
+202,New Mexico State Aggies,-3.0034,303
+203,Georgia State Panthers,-3.0448,327
+204,Florida International Panthers,-3.0541,179
+205,Elon Phoenix,-3.0854,169
+206,Bethune-Cookman Wildcats,-3.2105,320
+207,Portland Pilots,-3.3656,212
+208,UC Riverside Highlanders,-3.4282,261
+209,Fresno State Bulldogs,-3.4617,132
+210,UT Rio Grande Valley Vaqueros,-3.5113,178
+211,Troy Trojans,-3.5192,245
+212,Buffalo Bulls,-3.5562,230
+213,Denver Pioneers,-3.5956,298
+214,Campbell Fighting Camels,-3.6,203
+215,Longwood Lancers,-3.6124,166
+216,East Carolina Pirates,-3.7488,302
+217,Monmouth Hawks,-3.752,305
+218,Merrimack Warriors,-3.7954,296
+219,Mercer Bears,-3.8258,195
+220,Idaho Vandals,-3.8656,282
+221,Tulane Green Wave,-3.989,292
+222,Northern Iowa Panthers,-4.0054,224
+223,UT Arlington Mavericks,-4.0428,189
+224,Green Bay Phoenix,-4.0779,227
+225,Eastern Washington Eagles,-4.0869,265
+226,South Alabama Jaguars,-4.1112,200
+227,Drexel Dragons,-4.1251,219
+228,Cal Poly Mustangs,-4.2337,173
+229,Vermont Catamounts,-4.2495,333
+230,Boston University Terriers,-4.2557,168
+231,Harvard Crimson,-4.2685,333
+232,William & Mary Tribe,-4.3014,180
+233,Northeastern Huskies,-4.3061,243
+234,Montana Grizzlies,-4.3446,228
+235,Lehigh Mountain Hawks,-4.3686,253
+236,Utah Tech Trailblazers,-4.4645,229
+237,Houston Christian Huskies,-4.5224,191
+238,Milwaukee Panthers,-4.6161,279
+239,Presbyterian Blue Hose,-4.6645,276
+240,Lipscomb Bisons,-4.6898,244
+241,Jacksonville State Gamecocks,-4.7208,270
+242,Bradley Braves,-4.7665,323
+243,Ball State Cardinals,-4.8591,275
+244,Youngstown State Penguins,-5.05,141
+245,Fairfield Stags,-5.07,197
+246,Louisiana Ragin' Cajuns,-5.0701,312
+247,Long Beach State Beach,-5.1248,240
+248,Southern Miss Golden Eagles,-5.197,267
+249,UNC Asheville Bulldogs,-5.3435,281
+250,Tarleton State Texans,-5.3614,163
+251,Lindenwood Lions,-5.4194,326
+252,Cal State Bakersfield Roadrunners,-5.4581,221
+253,Iona Gaels,-5.4954,286
+254,UNC Greensboro Spartans,-5.5241,308
+255,UC Davis Aggies,-5.5289,251
+256,Wofford Terriers,-5.5643,287
+257,Sacramento State Hornets,-5.5799,327
+258,Northern Colorado Bears,-5.6339,232
+259,Kansas City Roos,-5.6374,272
+260,Evansville Purple Aces,-5.6382,153
+261,Northern Kentucky Norse,-5.6583,225
+262,Austin Peay Governors,-5.7211,289
+263,North Dakota State Bison,-5.7372,333
+264,Southern Utah Thunderbirds,-5.7507,338
+265,South Dakota Coyotes,-5.7551,295
+266,Dartmouth Big Green,-5.7899,291
+267,Little Rock Trojans,-5.8208,327
+268,Grambling Tigers,-5.833,206
+269,Georgia Southern Eagles,-5.8398,304
+270,Central Michigan Chippewas,-6.0535,242
+271,Purdue Fort Wayne Mastodons,-6.1254,257
+272,California Baptist Lancers,-6.1276,220
+273,Charleston Southern Buccaneers,-6.1733,262
+274,Winthrop Eagles,-6.2379,338
+275,Northwestern State Demons,-6.3072,223
+276,Brown Bears,-6.3318,338
+277,Abilene Christian Wildcats,-6.3407,209
+278,Coastal Carolina Chanticleers,-6.3753,233
+279,Jacksonville Dolphins,-6.6188,300
+280,Robert Morris Colonials,-6.6625,338
+281,Bellarmine Knights,-6.663,183
+282,SIU Edwardsville Cougars,-6.7503,264
+283,Eastern Kentucky Colonels,-6.8136,284
+284,North Carolina A&T Aggies,-6.8328,204
+285,Stetson Hatters,-6.9027,269
+286,Quinnipiac Bobcats,-6.9354,330
+287,Idaho State Bengals,-6.9734,271
+288,Marist Red Foxes,-6.979,306
+289,The Citadel Bulldogs,-7.0204,255
+290,Fairleigh Dickinson Knights,-7.0651,120
+291,Lafayette Leopards,-7.0718,311
+292,North Dakota Fighting Hawks,-7.0865,211
+293,Northern Arizona Lumberjacks,-7.1442,210
+294,New Hampshire Wildcats,-7.199,247
+295,Oakland Golden Grizzlies,-7.2107,301
+296,SE Louisiana Lions,-7.2542,144
+297,Sacred Heart Pioneers,-7.4283,297
+298,Army Black Knights,-7.4797,307
+299,UTSA Roadrunners,-7.6946,268
+300,VMI Keydets,-7.7946,258
+301,Central Connecticut Blue Devils,-7.8424,201
+302,West Florida Argonauts,-7.9239,330
+303,Southeast Missouri State Redhawks,-8.1084,317
+304,Alabama A&M Bulldogs,-8.1611,202
+305,East Texas A&M Lions,-8.2417,205
+306,Wagner Seahawks,-8.3233,259
+307,IU Indianapolis Jaguars,-8.4631,237
+308,North Carolina Central Eagles,-8.7517,338
+309,Southern Jaguars,-8.8154,277
+310,Omaha Mavericks,-8.8482,218
+311,Weber State Wildcats,-8.8574,274
+312,Nicholls Colonels,-8.9114,338
+313,Air Force Falcons,-9.019,273
+314,Mercyhurst Lakers,-9.0297,213
+315,Incarnate Word Cardinals,-9.0411,338
+316,Navy Midshipmen,-9.0678,333
+317,Bryant Bulldogs,-9.0786,299
+318,Missouri State Bears,-9.2862,246
+319,Cleveland State Vikings,-9.2881,222
+320,UMBC Retrievers,-9.308,260
+321,Morehead State Eagles,-9.3424,314
+322,North Florida Ospreys,-9.3695,215
+323,Southern Indiana Screaming Eagles,-9.4829,338
+324,Le Moyne Dolphins,-9.4984,321
+325,Saint Peter's Peacocks,-9.5322,321
+326,Maine Black Bears,-9.602,318
+327,Chicago State Cougars,-9.8366,248
+328,Manhattan Jaspers,-9.9379,316
+329,Long Island University Sharks,-9.9561,338
+330,New Haven Chargers,-9.964,285
+331,North Alabama Lions,-9.9794,198
+332,Prairie View A&M Panthers,-9.986,293
+333,West Georgia Wolves,-10.0665,315
+334,Binghamton Bearcats,-10.1276,256
+335,Bucknell Bison,-10.4306,318
+336,South Carolina State Bulldogs,-10.5618,294
+337,Mount St. Mary's Mountaineers,-10.7458,330
+338,South Carolina Upstate Spartans,-10.8978,338
+339,Coppin State Eagles,-10.9432,324
+340,Hampton Pirates,-10.9978,338
+341,LSU New Orleans Privateers,-11.0391,313
+342,Jackson State Tigers,-11.0475,149
+343,Niagara Purple Eagles,-11.2324,290
+344,Stonehill Skyhawks,-11.3877,252
+345,Detroit Mercy Titans,-11.5486,324
+346,UL Monroe Warhawks,-11.8165,338
+347,Western Illinois Leathernecks,-11.9134,338
+348,Norfolk State Spartans,-11.9849,338
+349,UAlbany Great Danes,-12.0429,338
+350,Delaware State Hornets,-12.2141,338
+351,NJIT Highlanders,-12.4052,338
+352,Texas Southern Tigers,-12.4802,338
+353,Gardner-Webb Runnin' Bulldogs,-12.5698,310
+354,Mississippi Valley State Delta Devils,-13.5992,338
+355,Eastern Illinois Panthers,-13.6051,338
+356,Loyola Maryland Greyhounds,-13.8082,333
+357,Rider Broncs,-13.984,338
+358,Morgan State Bears,-14.0381,338
+359,Canisius Golden Griffins,-14.3473,338
+360,Holy Cross Crusaders,-14.5752,338
+361,Alabama State Hornets,-16.4061,308
+362,Maryland Eastern Shore Hawks,-16.6825,338
+363,Alcorn State Braves,-16.7541,338
+364,Florida A&M Rattlers,-18.4228,338
+365,Arkansas-Pine Bluff Golden Lions,-21.6183,338
